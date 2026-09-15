@@ -11,8 +11,12 @@ return {
     config = function()
       require "configs.lspconfig"
     end,
+    opts = {
+        servers = {
+            clangd = { mason = false },
+        },
+    },
   },
-
   -- test new blink
   { import = "nvchad.blink.lazyspec" },
 
